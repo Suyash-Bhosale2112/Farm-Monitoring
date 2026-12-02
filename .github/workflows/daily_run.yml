@@ -8,11 +8,14 @@ on:
 jobs:
   run-pipeline:
     runs-on: ubuntu-latest
+<<<<<<< HEAD
     permissions:
       contents: write
     concurrency:
       group: daily-farm-monitor
       cancel-in-progress: false
+=======
+>>>>>>> origin/main
     steps:
       - uses: actions/checkout@v4
 
@@ -29,6 +32,7 @@ jobs:
           GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+<<<<<<< HEAD
           CLOUD_SCORE_THRESHOLD: ${{ vars.CLOUD_SCORE_THRESHOLD || '0.60' }}
           CLOUD_MASK_METHOD: ${{ vars.CLOUD_MASK_METHOD || 'omnicloudmask' }}
         run: python pipeline.py
@@ -45,3 +49,6 @@ jobs:
               -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
             git push
           fi
+=======
+        run: python pipeline.py
+>>>>>>> origin/main
