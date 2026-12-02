@@ -1,0 +1,14 @@
+# Secrets and keys — never commit these
+*.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.db-shm
+*.db-wal
+*.db-journal
